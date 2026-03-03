@@ -1,55 +1,68 @@
-# AnneCare - Gebelik Takip Uygulaması
+📱 AnneCare – Mobil Uygulama
 
-AnneCare, gebelik sürecindeki anne adaylarının kan şekeri, beslenme, aktivite ve eğitim ihtiyaçlarını tek bir platformda toplayan, modern ve premium tasarımlı bir mobil uygulama prototipidir.
+AnneCare, ebeveynlerin çocuk gelişimini takip edebileceği, bakım süreçlerini kolaylaştıran modern bir mobil uygulamadır.
+Uygulama React Native + Expo kullanılarak geliştirilmiştir.
 
-## 🚀 Özellikler
+🚀 Yerelde Nasıl Çalıştırılır?
+1️⃣ Gerekli Kurulumlar
 
-- **Dashboard:** Haftalık gebelik durumu, su tüketimi ve ölçüm hedefleri özeti.
-- **Kan Şekeri Takibi:** Açlık/Tokluk kayıtları, trend grafiği ve akıllı uyarı sistemi (Düşük/Yüksek şeker uyarıları).
-- **Beslenme Günlüğü:** Öğün bazlı kalori ve karbonhidrat takibi.
-- **Aktivite Planı:** Gebeliğe uygun egzersiz listesi ve tamamlama takibi.
-- **Eğitim Rehberi:** Uzman onaylı içerikler ve detaylı okuma ekranları.
-- **Günlük Hedefler:** Su, adım ve ölçüm hedefleri için ilerleme çubukları.
-- **Acil İletişim:** Tek tuşla WhatsApp veya telefon üzerinden doktora ulaşım.
-- **Premium UI:** Koral/Pembe gradient geçişleri, yumuşak gölgeler ve yuvarlak hatlar.
+Bilgisayarınızda aşağıdaki araçların kurulu olması gerekir:
 
-## 🛠️ Kullanılan Teknolojiler
+Node.js (LTS)
+👉 https://nodejs.org
 
-- **React (Web):** Mobil deneyimi simüle eden yüksek sadakatli web uygulaması.
-- **Tailwind CSS:** Modern ve responsive tasarım sistemi.
-- **Framer Motion:** Akıcı ekran geçişleri ve mikro etkileşimler.
-- **Lucide React:** Minimalist ve tutarlı ikon seti.
-- **Recharts:** Kan şekeri trend analiz grafikleri.
-- **React Hook Form:** Performanslı ve güvenli form yönetimi.
-- **Dayjs:** Yerelleştirilmiş tarih ve saat işlemleri.
+Git
+👉 https://git-scm.com
 
-## 📦 Kurulum ve Çalıştırma
+Expo CLI
 
-1. Bağımlılıkları yükleyin:
-   ```bash
-   npm install
-   ```
+npm install -g expo-cli
 
-2. Uygulamayı başlatın:
-   ```bash
-   npm run dev
-   ```
+Android Studio (Android Emulator için)
+veya
 
-## 📂 Dosya Yapısı
+Expo Go (Fiziksel telefon için – Play Store / App Store)
 
-- `src/theme/`: Tasarım tokenları (renkler, spacing, shadow).
-- `src/components/`: Ortak UI bileşenleri (AppCard, PrimaryButton, vb.).
-- `src/services/`: Mock API katmanı ve veri yönetimi.
-- `src/types/`: TypeScript arayüz tanımları.
-- `src/data/`: Başlangıç mock içerikleri.
+2️⃣ Projeyi Klonlama
+git clone https://github.com/nisanurakgul/annecare.git
+cd annecare
+3️⃣ Bağımlılıkları Yükleme
+npm install
+4️⃣ Uygulamayı Çalıştırma
+expo start
 
-## 📝 Git Commit Planı
+Açılan ekrandan:
 
-1. `feat: proje kurulumu ve tema tokenlarının oluşturulması`
-2. `feat: ortak UI bileşenlerinin (AppCard, Button, vb.) geliştirilmesi`
-3. `feat: mock veri ve servis katmanının kurulması`
-4. `feat: dashboard ve navigasyon yapısının implementasyonu`
-5. `feat: kan şekeri takip modülü ve grafik entegrasyonu`
-6. `feat: beslenme, aktivite ve eğitim modüllerinin eklenmesi`
-7. `fix: form yönetimi ve alert mantığının iyileştirilmesi`
-8. `docs: README ve proje dökümantasyonunun tamamlanması`
+📱 QR kod ile Expo Go üzerinden
+
+🤖 Android Emulator
+
+🍎 iOS Simulator (Mac)
+
+kullanarak uygulamayı çalıştırabilirsiniz.
+
+🎥 Uygulama Tanıtım Videosu (YouTube)
+
+Uygulama çalışır durumdayken çekilmiş maksimum 1 dakikalık tanıtım videosu:
+
+🔗 YouTube Linki:
+👉 (https://youtu.be/TBzuQOYREVA )
+
+🛠️ Kullanılan Teknolojiler
+
+React Native
+
+Expo
+
+JavaScript / TypeScript
+
+Expo Router / Navigation
+
+Modern UI bileşenleri
+
+
+📌 Notlar
+
+Proje eğitim amaçlı geliştirilmiştir.
+
+Arayüz ve özellikler ilerleyen sürümlerde geliştirilebilir.
