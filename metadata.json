@@ -1,0 +1,5 @@
+{
+  "name": "AnneCare",
+  "description": "Gebelikte günlük takip, beslenme, aktivite ve eğitim rehberi.",
+  "requestFramePermissions": ["notifications"]
+}
